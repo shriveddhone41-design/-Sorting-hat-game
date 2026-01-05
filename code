@@ -1,0 +1,68 @@
+print("Welcome to Sorting hat ceremoney")
+
+Gryffindor=0
+Ravenclaw=0
+Hufflepuff=0
+Slytherin=0
+print(""" Q1) Do you like dawn or dusk
+               1) Dawn
+               2) Dusk""")   #first question
+answer=int(input("Enter your answer:"))
+if answer == 1 :
+ Gryffindor = Gryffindor + 1
+ Ravenclaw = Ravenclaw + 1
+elif answer == 2:
+ Hufflepuff = Hufflepuff + 1
+ Slytherin = Slytherin + 1
+else :
+  print("Wrong input")
+
+print('''Q2) When I’m dead, I want people to remember me as:
+    1) The Good
+    2) The Great
+    3) The Wise
+    4) The Bold''')     #Second question
+num=int(input("Enter your answer:"))
+
+if num==1 :
+ Hufflepuff = Hufflepuff +2
+elif num==2:
+  Slytherin = Slytherin +2
+elif num==3:
+  Ravenclaw = Ravenclaw +2
+elif num==4:
+  Gryffindor = Gryffindor +2
+else :
+  print("Wrong Input")
+
+print("""Q3) Which kind of instrument most pleases your ear?
+    1) The violin
+    2) The trumpet
+    3) The piano
+    4) The drum""")   #Third question
+option=int(input("Enter your answer:"))
+
+if option== 1:
+  Slytherin =Slytherin +4
+elif option== 2:
+  Hufflepuff = Hufflepuff +4
+elif option== 3:
+  Ravenclaw = Ravenclaw +4
+elif option== 4:
+  Gryffindor =Gryffindor +4
+else :
+  print("Wrong input")
+
+print("Gryffindor :",Gryffindor)
+print("Slytherin :",Slytherin )
+print("Ravenclaw:",Ravenclaw)
+print("Hufflepuff:",Hufflepuff)
+
+if Gryffindor>=Slytherin and Gryffindor>=Hufflepuff and Gryffindor>=Ravenclaw :
+  print("You belong to 🦁 Gryffindor")
+elif Ravenclaw>= Hufflepuff and Ravenclaw>= Slytherin :
+  print("You belong to 🦅 Ravenclaw ")
+elif  Hufflepuff>=Slytherin :
+  print("You belong to 🦡 Hufflepuff")
+else :
+  print("You belong to 🐍 Slytherin ")
